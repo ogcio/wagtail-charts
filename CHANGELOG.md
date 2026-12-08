@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0 (2026-12-08)
+
+Accessibility:
+
+- Every chart type now renders its values in the "View chart data" table, not only vertical
+  bar charts. Waterfall charts list each step's change alongside the running total.
+
 ## 0.2.0 (2026-11-25)
 
 Accessibility:
