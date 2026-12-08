@@ -97,6 +97,18 @@ object, which is deep-merged into the chart's Chart.js options:
 Callbacks are looked up by name and never evaluated as code, so charts work under a Content
 Security Policy without `'unsafe-eval'`.
 
+### Data table
+
+Below each chart, a "View chart data" disclosure (`<details>`) holds the chart's values as an HTML
+table, so people using screen readers or keyboards can read the figures the chart draws. The chart
+title is the table caption, each series is a row, and each category is a column. Waterfall charts
+show each step's change alongside the running total instead.
+
+The table is left out when the chart's data isn't a complete grid, for example when a row has
+fewer values than there are categories. It has no styling of its own: style it with your site's
+CSS, or change or remove it by overriding the template (see below). The template builds it with
+the `chart_data_table` filter from `wagtailcharts_tags`.
+
 ### Templates
 
 To change the chart markup, override `wagtailcharts/blocks/chart_block.html` in your project's
