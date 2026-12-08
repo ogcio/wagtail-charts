@@ -7,6 +7,8 @@ Accessibility:
 - Vertical bar charts now render their values in a keyboard-accessible data table inside a
   "View chart data" disclosure, with series and category headers.
 
+## 0.1.1 (2026-11-11)
+
 Security and maintenance (AB#45699):
 
 - Chart config callbacks are no longer run through `new Function()`. They are looked up by name
